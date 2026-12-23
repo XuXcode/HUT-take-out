@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="frontend/src/assets/image/hut-emblem.png" width="84" alt="湖南工业大学校徽">
-</p>
-
 <h1 align="center">HUT 外卖</h1>
 
 <p align="center">湖南工业大学校园点餐与店铺管理系统</p>
