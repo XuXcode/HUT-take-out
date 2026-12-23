@@ -3,13 +3,13 @@
 <p align="center">湖南工业大学校园点餐与店铺管理系统</p>
 
 <p align="center">
-  <img src="docs/icons/java.svg" width="34" height="34" alt="Java" title="Java">&nbsp;
-  <img src="docs/icons/spring.svg" width="34" height="34" alt="Spring" title="Spring">&nbsp;
-  <img src="docs/icons/mysql.svg" width="34" height="34" alt="MySQL" title="MySQL">&nbsp;
-  <img src="docs/icons/redis.svg" width="34" height="34" alt="Redis" title="Redis">&nbsp;
-  <img src="docs/icons/vuejs.svg" width="34" height="34" alt="Vue.js" title="Vue.js">&nbsp;
-  <img src="docs/icons/typescript.svg" width="34" height="34" alt="TypeScript" title="TypeScript">&nbsp;
-  <img src="docs/icons/vitejs.svg" width="34" height="34" alt="Vite" title="Vite">
+  <img src="docs/icons/java.svg" height="28" alt="Java" title="Java">
+  <img src="docs/icons/spring.svg" height="28" alt="Spring Boot" title="Spring Boot">
+  <img src="docs/icons/mysql.svg" height="28" alt="MySQL" title="MySQL">
+  <img src="docs/icons/redis.svg" height="28" alt="Redis" title="Redis">
+  <img src="docs/icons/vuejs.svg" height="28" alt="Vue.js" title="Vue.js">
+  <img src="docs/icons/typescript.svg" height="28" alt="TypeScript" title="TypeScript">
+  <img src="docs/icons/vitejs.svg" height="28" alt="Vite" title="Vite">
 </p>
 
 <p align="center">
