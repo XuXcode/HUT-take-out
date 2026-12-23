@@ -1,0 +1,10 @@
+@import './common/main.wxss';
+
+page { background-color: #F6F6FA; color: #302D3D; }
+
+[data-custom-hidden="true"],[bind-data-custom-hidden="true"]{display: none !important;}
+button[type=primary], .add_btn { color: #ffffff !important; }
+
+button[type=primary], .add_btn, .btnBox button, .pay-btn, .checkout-btn { background:#7965BC !important; color:#ffffff !important; border-color:#7965BC !important; }
+
+.order_but, .order_but_rit, .add_btn { background:#7965BC !important; color:#ffffff !important; border:1px solid #7965BC !important; }
