@@ -3,6 +3,16 @@
 <p align="center">湖南工业大学校园点餐与店铺管理系统</p>
 
 <p align="center">
+  <img src="docs/icons/java.svg" width="34" height="34" alt="Java" title="Java">&nbsp;
+  <img src="docs/icons/spring.svg" width="34" height="34" alt="Spring" title="Spring">&nbsp;
+  <img src="docs/icons/mysql.svg" width="34" height="34" alt="MySQL" title="MySQL">&nbsp;
+  <img src="docs/icons/redis.svg" width="34" height="34" alt="Redis" title="Redis">&nbsp;
+  <img src="docs/icons/vuejs.svg" width="34" height="34" alt="Vue.js" title="Vue.js">&nbsp;
+  <img src="docs/icons/typescript.svg" width="34" height="34" alt="TypeScript" title="TypeScript">&nbsp;
+  <img src="docs/icons/vitejs.svg" width="34" height="34" alt="Vite" title="Vite">
+</p>
+
+<p align="center">
   <a href="#界面预览">界面预览</a> ·
   <a href="#订单流程">订单流程</a> ·
   <a href="#技术栈">技术栈</a> ·
